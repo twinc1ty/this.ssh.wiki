@@ -1,0 +1,1 @@
+This is a desktop application built with NUXT for frontend and Rust - Tauri for backend that provides a user-friendly interface for managing SSH keys on your system. The application allows users to view, create, and remove SSH keys while providing real-time status information about loaded keys in the SSH agent.
